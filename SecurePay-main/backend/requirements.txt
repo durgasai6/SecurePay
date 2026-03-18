@@ -1,0 +1,32 @@
+# API Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+
+# Database
+sqlalchemy
+asyncpg
+alembic
+psycopg2-binary
+
+# Redis
+redis
+aioredis
+
+# Auth & Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+email-validator
+
+# HTTP Client
+httpx
+
+# Email Alerts
+sendgrid
+
+# Utilities
+loguru
+python-dateutil

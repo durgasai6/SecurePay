@@ -1,0 +1,36 @@
+# API
+fastapi
+uvicorn[standard]
+pydantic
+
+# ML Core
+scikit-learn
+xgboost
+numpy
+pandas
+scipy
+
+# Deep Learning
+torch
+torchvision
+
+# Explainability
+shap
+
+# Experiment Tracking
+mlflow
+
+# Data & Preprocessing
+imbalanced-learn
+joblib
+
+# Visualization
+matplotlib
+seaborn
+plotly
+
+# Utilities
+python-dotenv
+loguru
+httpx
+redis
